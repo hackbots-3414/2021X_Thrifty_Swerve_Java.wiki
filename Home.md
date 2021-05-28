@@ -41,8 +41,9 @@ From <http://www.ctr-electronics.com/downloads/api/java/html/classcom_1_1ctre_1_
 
 From <https://docs.wpilib.org/en/stable/docs/software/advanced-controls/controllers/pidcontroller.html> 
 
-**** Once all this is done in 2021X_thirdcoast, build, do `.\gradlew publishToMavenLocal` in VS Code terminal
+**Once all this is done in 2021X_thirdcoast, build, do `.\gradlew publishToMavenLocal` in VS Code terminal**
 
+***
 
 ## Confirm wheel and array position in Thrifty Swerve project
 ```
